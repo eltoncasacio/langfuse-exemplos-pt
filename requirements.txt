@@ -1,0 +1,2 @@
+langfuse==4.5.1
+openai>=1.0.0
