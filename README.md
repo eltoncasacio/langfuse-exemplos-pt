@@ -1,5 +1,11 @@
 # Langfuse: Guia Completo em Português 🇧🇷
 
+[![Python](https://img.shields.io/badge/python-3.9+-blue.svg)](https://www.python.org/downloads/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Langfuse](https://img.shields.io/badge/Made%20with-Langfuse-blueviolet)](https://langfuse.com)
+[![GitHub stars](https://img.shields.io/github/stars/eltoncasacio/langfuse-exemplos-pt?style=social)](https://github.com/eltoncasacio/langfuse-exemplos-pt/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/eltoncasacio/langfuse-exemplos-pt?style=social)](https://github.com/eltoncasacio/langfuse-exemplos-pt/network/members)
+
 Tutorial completo de Langfuse para observabilidade de LLMs com exemplos práticos.
 
 ## 🎯 O que é Langfuse?
